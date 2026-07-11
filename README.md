@@ -22,12 +22,12 @@
 
 ### <p align="center">GitHub Overview</p>
 <p align="center">
-  <img align="top" height="160" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Ctrl-Z-My-Life&show_icons=true&theme=dark&hide_border=true&bg_color=00000000&icon_color=C792EA&title_color=C792EA&text_color=FFFFFF" />
-  <img align="top" height="160" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Ctrl-Z-My-Life&layout=compact&theme=dark&hide_border=true&bg_color=00000000&title_color=C792EA&text_color=FFFFFF" />
+  <img align="top" height="160" src="https://github-readme-stats-sigma-five.vercel.app/api?username=forgotTheAwait&show_icons=true&theme=dark&hide_border=true&bg_color=00000000&icon_color=C792EA&title_color=C792EA&text_color=FFFFFF" />
+  <img align="top" height="160" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=forgotTheAwait&layout=compact&theme=dark&hide_border=true&bg_color=00000000&title_color=C792EA&text_color=FFFFFF" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ctrl-Z-My-Life&theme=react-dark&area=true&hide_border=true&color=C792EA&line=C792EA&point=FFFFFF" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=forgotTheAwait&theme=react-dark&area=true&hide_border=true&color=C792EA&line=C792EA&point=FFFFFF" />
 </p>
 
 ---
@@ -58,7 +58,7 @@ Feel free to message me on Instagram if you need anything.
 
 ### <p align="center">Profile Views</p>
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Ctrl-Z-My-Life&label=Profile+Views&color=C792EA&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=forgotTheAwait&label=Profile+Views&color=C792EA&style=flat" />
 </p>
 
 <p align="center">
