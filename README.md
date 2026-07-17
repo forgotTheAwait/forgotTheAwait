@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,git,vscode,linux" />
+  <img src="https://skillicons.dev/icons?i=python,git,github,vscode,linux,bash,html,css,js,typescript" />
 </p>
 
 <p align="center">
