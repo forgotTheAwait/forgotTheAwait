@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=C792EA&center=true&vCenter=true&width=600&lines=Hi,+I'm+Alireza;Welcome+to+my+GitHub;Im+Learning+Python;Building+Cool+Projects" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=C792EA&center=true&vCenter=true&width=600&lines=Hi,+I'm+Alireza;Welcome+to+my+GitHub;Learning+Python;Building+Cool+Projects" />
 </p>
 
 <p align="center">
